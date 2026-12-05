@@ -2,7 +2,7 @@
 title: "笔耕"
 description: 
 slug: writing
-date: 2026-12-4
+date: 2026-12-04
 image:
 math: true
 hidden: false
