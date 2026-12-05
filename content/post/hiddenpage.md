@@ -4,7 +4,9 @@ description: 想不到你居然发现了这里！
 slug: hidden-page
 date: 2026-12-05
 draft: false
-hidden: true
+_build: 
+   list: never
+   render: always
 image: 
 categories:
     - Function

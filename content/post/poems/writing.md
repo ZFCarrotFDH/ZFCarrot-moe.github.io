@@ -5,7 +5,9 @@ slug: writing
 date: 2026-12-04
 image:
 math: true
-hidden: false
+_build: 
+   list: never
+   render: never
 comments: true
 darft: true
 categories:
