@@ -147,3 +147,5 @@ X<sup>n</sup> + Y<sup>n</sup> = Z<sup>n</sup>
 Press <kbd>CTRL</kbd> + <kbd>ALT</kbd> + <kbd>Delete</kbd> to end the session.
 
 Most <mark>salamanders</mark> are nocturnal, and hunt for insects, worms, and other small creatures.
+
+<a href="https://zfcarrotfdh.github.io/ZFCarrot-moe.github.io/post/2026/12/hidden-page/">链接文本</a>

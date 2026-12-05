@@ -1,0 +1,19 @@
+---
+title: "笔耕"
+description: 
+slug: writing
+date: 2026-12-4
+image:
+math: true
+hidden: false
+comments: true
+darft: true
+categories:
+    - Poems
+tags:
+    - 绝句
+---
+
+孤笔孤卷孤灯盏，落珠随意三千言.
+
+何日
